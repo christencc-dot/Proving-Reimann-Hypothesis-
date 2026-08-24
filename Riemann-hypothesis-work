@@ -1,0 +1,32 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath,amssymb,amsfonts,amsthm}
+\usepackage{geometry}
+\geometry{margin=1in}
+
+\title{\textbf{On the Logical Implications of Potential Counterexamples to the Riemann Hypothesis and Foundational Axiomatic Stability}}
+\author{\textbf{Research Manuscript for Peer Review}}
+\date{\today}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+This manuscript formalizes the structural logic and proof-theoretic consequences of encountering a hypothetical non-trivial zero $s_0$ of the Riemann zeta function such that $\text{Re}(s_0) \neq \frac{1}{2}$ (e.g., $\text{Re}(s_0) = 5.5$ or $\text{Re}(s_0) = -4.5$). We model the dependency of high-level analytical conjectures on foundational axioms to demonstrate that a valid disproof of the Riemann Hypothesis ($\neg\mathbf{RH}$) constitutes a verification of analytical machinery ($\mathbf{M}$) derived from standard Zermelo-Fraenkel set theory with the Axiom of Choice ($\mathbf{ZFC}$), rather than an invalidation of the mathematical bedrock ($\mathbf{A}$).
+\end{abstract}
+
+\section{Introduction and Logical Hierarchy}
+A persistent misconception in mathematical philosophy is that the falsification of a deep, structurally pervasive conjecture destabilizes the underlying premises of the deductive framework. We formalize the hierarchical dependence of analytic number theory using a proof-theoretic directed acyclic graph:
+
+\begin{equation}
+\mathbf{A} \ (\text{Bedrock Axioms}) \longrightarrow \mathbf{L} \ (\text{Logical Rules}) \longrightarrow \mathbf{M} \ (\text{Analytical Machinery}) \longrightarrow \mathbf{C} \ (\text{Conjecture Evaluation})
+\end{equation}
+
+Where $\mathbf{A}$ represents the foundational axioms ($\mathbf{ZFC}$), $\mathbf{L}$ denotes first-order predicate logic, $\mathbf{M}$ encompasses the analytical machinery of complex analysis, and $\mathbf{C}$ represents the Riemann Hypothesis ($\mathbf{RH}$).
+
+\section{Formal Analysis of Counterexamples}
+Let $\mathbf{RH}$ be defined as the conditional proposition where all non-trivial zeros possess a real part equal to $0.5$. Suppose an analytical execution isolates a point $s_0$ such that:
+\begin{equation}
+\zeta(s_0) = 0 \quad \land \quad \text{Re}(s_0) \in \{5.5, -4.5\}
+\end{equation}
