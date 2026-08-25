@@ -13,7 +13,7 @@ The table below outlines which versions of this project currently receive securi
 
 Please do not open public GitHub issues for security vulnerabilities. 
 
-To report a bug, issue, or security flaw, please send a detailed email to **your-email@example.com**.
+To report a bug, issue, or security flaw, please send a detailed email to **christencc@icloud.com**.
 
 ### What to Include
 * A clear description of the issue.
